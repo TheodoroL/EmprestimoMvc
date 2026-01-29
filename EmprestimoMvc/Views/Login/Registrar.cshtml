@@ -1,0 +1,45 @@
+﻿@using EmprestimoMvc.DTO
+
+@model UsuarioRegisterDTO;
+
+
+@{
+    ViewData["Title"] = "Cadastrar";
+    Layout = "_LayoutDeslogada";
+
+}
+
+<div asp-validation-summary="All" class="text-danger">
+</div>
+
+<div class="container">
+    <div class="row">
+        <form method="post" asp-controller="Login" asp-action="Registrar">
+            <div class="form-group">
+                <label for="email">Email </label>
+                <input type="email" class="form-control" id="email" placeholder="email" asp-for="Email">
+            </div>
+
+            <div class="form-group">
+                <label for="nome">Nome </label>
+                <input type="text" class="form-control" id="nome" placeholder="nome" asp-for="Nome">
+            </div>
+
+            <div class="form-group">
+                <label for="password">Senha</label>
+                <input type="password" class="form-control" id="password" placeholder="Senha" asp-for="Senha">
+            </div>
+
+            <div class="form-group">
+                <label for="password">Confirma Senha</label>
+                <input type="password" class="form-control" id="password" placeholder="Senha" asp-for="ConfirmaSenha">
+            </div>
+
+
+            <div class="d-flex justify-content-center mt-2">
+                <a asp-controller="Login" asp-action="Index" class="btn w-25 mx-2">Logar</a>
+                <button type="submit" class="btn btn-primary w-25 mx-2">Cadastrar</button>
+            </div>
+        </form>
+    </div>
+</div>
